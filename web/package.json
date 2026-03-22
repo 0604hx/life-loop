@@ -1,0 +1,7 @@
+{
+    "name": "@life-loop/web",
+    "description": "PC端后台管理",
+    "dependencies": {
+        "@life-loop/shared": "workspace:*"
+    }
+}

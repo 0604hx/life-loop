@@ -1,0 +1,26 @@
+{
+    "globalStyle": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "周期记",
+        "navigationBarBackgroundColor": "#ff0000",
+        "navigationBarTextStyle": "black"
+    },
+    "easycom": {
+        "autoscan": true,
+        "custom": {
+            "^wd-(.*)": "wot-design-uni/components/wd-$1/wd-$1.vue"
+        }
+    },
+    "pages": [
+        { "path": "pages/index", "name": "home" },
+        { "path": "pages/mine", "name": "mine" }
+    ],
+    "subPackages": [
+        {
+            "root": "pages-sub",
+            "pages": [
+                { "path": "about" }
+            ]
+        }
+    ]
+}
